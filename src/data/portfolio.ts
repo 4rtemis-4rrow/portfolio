@@ -253,7 +253,7 @@ export const PROJECTS: Project[] = [
     primaryLang: 'C / Cython',
     role: 'Author',
     status: 'Web Framework',
-    tagline: 'A highly optimized Python backend framework written mostly in C and Cython for near-native speed.',
+    tagline: 'A highly optimized (in theory) Python experimental backend framework written mostly in C and Cython for near-native speed.',
     summary:
       'Quasar pairs an ergonomic, flexible Python API with a core built predominantly in C and Cython. By pushing the hottest execution paths (parsing, routing, and request/response plumbing) out of interpreted Python and into compiled native code, it delivers near-native speed without forcing rigid framework opinions.',
     motivation:
@@ -264,6 +264,7 @@ export const PROJECTS: Project[] = [
       'Near-native request handling speed paired with a clean, flexible Python interface for application code.',
       'Minimal allocations across request parsing, route dispatch, and response serialization.',
       'Stays unopinionated and adaptable so teams can wire in their own storage, serialization, or middleware.',
+      'It ended up being slower than Flask, still trying to optimize it further.',
     ],
     specs: [
       { label: 'Core', value: 'C & Cython' },
